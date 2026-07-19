@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+    <div class="container">
+        <h1>Fitness Tracker</h1>
+        
+        <div class="input-section">
+        <h2>Log Workout</h2>
+        <form action="submit" id=" logWorkout ">
+                <input type="text" id="workout-type" placeholder="Exercise (e.g., Push-ups)" required>
+                <input type="number" id="sets" placeholder="Sets" required min="0" max="10">
+                <input type="number" id="reps" placeholder="reps" required min="0" max="50">
+        </form>
+            <button type="button" id="add-workout">Add Workout</button>
+        </div>
+
+        <div class="input-section">
+        <h2>Log Weight</h2>
+        <form action="submit">
+            <input type="number" id="weight-input" placeholder="Weight (kg)" required>
+            <input type="date" id="weight-date" required>
+        </form>
+            <button type="submit" id="add-weight">Add Weight</button>
+
+        </div>
+
+        <div class="display-section">
+            <h2>Workouts</h2>
+            <ul id="workout-list"></ul>
+        </div>
+
+        <div class="display-section">
+            <h2>Weight Log</h2>
+            <ul id="weight-list"></ul>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    </body>
+</html>
